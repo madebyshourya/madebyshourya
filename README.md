@@ -2,9 +2,9 @@
 
 ### Shourya Saxena
 
-I design and build websites for businesses, from landing pages to full redesigns. I also work with development teams to turn Figma designs into responsive, accessible components.
+I design and build websites for businesses. I care about typography, clean code and the little interactions that make a website feel just right.
 
-I work with **Figma, React, Next.js, TypeScript, Tailwind CSS and GSAP**.
+Usually working with **Figma, React, Next.js, TypeScript, Tailwind CSS and GSAP**, plus whatever the project calls for.
 
 I’m putting together my portfolio and taking on freelance projects.
 
