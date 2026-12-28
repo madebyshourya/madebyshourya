@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="164" height="50" viewBox="0 0 164 50">
+  <title>Follow on X</title>
+  <defs>
+    <linearGradient id="azure" x2="0" y2="1"><stop stop-color="#2865f5"/><stop offset="1" stop-color="#1148dc"/></linearGradient>
+    <linearGradient id="glint"><stop stop-color="white" stop-opacity="0"/><stop offset=".38" stop-color="white" stop-opacity=".4"/><stop offset="1" stop-color="white" stop-opacity="0"/></linearGradient>
+    <filter id="cast" x="-20%" y="-30%" width="140%" height="180%"><feGaussianBlur stdDeviation="2.6"/></filter>
+  </defs>
+  <g transform="translate(4 3)">
+    <rect x=".5" y=".5" width="155" height="39" rx="8.5" fill="#fafafa" stroke="#d4d4d7"/>
+    <path transform="translate(15 12) scale(.666667)" fill="#19191c" fill-rule="evenodd" d="M2 2h6.2l5.4 7.2L20 2h2l-7.5 8.4L23 22h-6.2l-5.9-8L3.8 22h-2l8.2-9.2ZM5 3.5l12.6 17H20l-12.6-17Z"/>
+    <text x="78" y="25" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="-.32" fill="#19191c">Follow on X</text>
+    <path transform="translate(125 12) scale(.666667)" d="M5 19 18 6M7 5.5h9a2.5 2.5 0 0 1 2.5 2.5v9" fill="none" stroke="#19191c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
